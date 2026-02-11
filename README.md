@@ -1,2 +1,2 @@
 # TextVenture-Game-Open-Source
-this is a aphla vesrion so it might have some changes
+This Is A Open Source Game Where You Go Though Puzzles In a Text Based Environment Game
